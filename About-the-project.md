@@ -7,9 +7,10 @@ is a project made by:
 This project was made for two weeks for "Musala Soft". The idea of the project is a calendar. It's incredibly useful and simple to use for any and all occasions! 
 
 # It has these features:
+
 > It's minimizable and it will stay in the system tray for easy use!
 
-> Implemented business logic (add cool info like how we won at shipka's battle)
+> Implemented business logic!
 
 > It supports every possible year in the past, the current times and in the future! Even the time before Jesus Christ was born or in the far far future!
 
@@ -25,11 +26,10 @@ This project was made for two weeks for "Musala Soft". The idea of the project i
 
 > Label shows you if you don't have any events for the day.
 
-> Simple and beautifully made UI.
+> Simple,professional and beautifully made UI.
 
 > It even has it's own date base!
  
-> Charming and cute art.
 
 
 
